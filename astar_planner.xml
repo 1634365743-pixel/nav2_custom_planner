@@ -1,0 +1,5 @@
+<library path="nav2_custom_planner">
+  <class name="nav2_custom_planner/AStarPlanner" type="nav2_custom_planner::AStarPlanner" base_class_type="nav2_core::GlobalPlanner">
+    <description>自定义A*全局规划器插件</description>
+  </class>
+</library>
